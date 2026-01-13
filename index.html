@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 여성 정부지원금 종합 가이드</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --main-pink: #FF6B95;
+            --point-pink: #FF477E;
+            --dark-pink: #C2185B;
+            --hover-pink: #880E4F;
+            --bg-pink: #FFF0F3;
+            --card-info-bg: #FDF2F5;
+            --white: #ffffff;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Noto Sans KR', sans-serif; background-color: var(--bg-pink); color: #333; line-height: 1.6; padding: 40px 20px; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        .page-header { text-align: center; margin-bottom: 50px; }
+        .page-header .badge { display: inline-block; background-color: var(--main-pink); color: #fff; padding: 6px 20px; border-radius: 50px; font-weight: 700; font-size: 0.95rem; margin-bottom: 15px; }
+        .page-header h1 { font-size: 2.5rem; font-weight: 900; color: var(--point-pink); }
+        .section-title { font-size: 1.8rem; color: var(--point-pink); margin: 60px 0 25px; padding-left: 15px; border-left: 6px solid var(--main-pink); font-weight: 900; }
+        .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 25px; }
+        .card { background-color: var(--white); border-radius: 25px; overflow: hidden; box-shadow: 0 12px 30px rgba(255, 107, 149, 0.15); display: flex; flex-direction: column; }
+        .card-top { background-color: var(--main-pink); color: var(--white); padding: 25px; }
+        .card-top .amount { font-size: 1.9rem; font-weight: 900; display: block; }
+        .card-top .sub-text { font-size: 0.9rem; opacity: 0.9; font-weight: 500; }
+        .card-body { padding: 25px; flex-grow: 1; }
+        .card-body h2 { font-size: 1.3rem; font-weight: 900; color: #222; margin-bottom: 12px; }
+        .card-body .desc { font-size: 0.85rem; color: #777; margin-bottom: 20px; min-height: 40px; }
+        .info-box { background-color: var(--card-info-bg); border-radius: 15px; padding: 15px; margin-bottom: 20px; }
+        .info-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-size: 0.78rem; letter-spacing: -0.5px; }
+        .info-row:last-child { margin-bottom: 0; }
+        .info-row .label { color: #A0A0A0; flex-shrink: 0; margin-right: 10px; }
+        .info-row .value { color: #444; font-weight: 700; text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .btn-apply { display: block; background-color: var(--dark-pink); color: var(--white); text-align: center; text-decoration: none; padding: 18px; border-radius: 15px; font-size: 1.1rem; font-weight: 700; margin: 0 25px 30px 25px; transition: all 0.3s ease; }
+        .btn-apply:hover { background-color: var(--hover-pink); transform: translateY(-2px); }
+        @media (max-width: 600px) { .page-header h1 { font-size: 1.8rem; } .card-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+<div class="container" id="content-area">
+    <header class="page-header">
+        <div class="badge">2026 여성 정책 & 신청 경로 업데이트</div>
+        <h1>2026 여성 <span>행복 지원</span> 가이드</h1>
+    </header>
+    </div>
+
+<script>
+    const fullData = {
+        "임신·출산 및 육아 지원": [
+            { amount: "월 120만원 / 60만원", sub: "부모급여 인상 반영", title: "부모급여", desc: "영아기 양육 가정에 직접 현금을 지원합니다.", link: "https://www.bokjiro.go.kr", info: { "담당기관": "보건복지부 (복지로)", "신청경로": "복지서비스 신청 > 영유아 > 부모급여", "지원내용": "0세 120만원 / 1세 60만원" } },
+            { amount: "월 10만원", sub: "만 8세 미만 전 아동 대상", title: "아동수당", desc: "지급 연령이 만 8세 미만으로 확대되었습니다.", link: "https://www.bokjiro.go.kr", info: { "담당기관": "보건복지부 (복지로)", "신청경로": "복지서비스 신청 > 영유아 > 아동수당", "지급대상": "0세 ~ 만 8세 미만 모든 아동" } },
+            { amount: "최대 300만원", sub: "첫째 200만, 둘째 이상 300만", title: "첫만남이용권", desc: "출산 시 초기 양육 비용을 바우처로 지급합니다.", link: "https://www.bokjiro.go.kr", info: { "담당기관": "보건복지부 (복지로)", "신청경로": "복지서비스 신청 > 임신출산 > 첫만남이용권", "지급수단": "국민행복카드 바우처 포인트" } },
+            { amount: "월 최대 250만원", sub: "통상임금 100~80% 지원", title: "육아휴직 급여", desc: "육아휴직 기간 중 소득 상실을 보전해 드립니다.", link: "https://www.work24.go.kr", info: { "담당기관": "고용노동부 (고용24)", "신청경로": "출산휴가/육아휴직 > 육아휴직 급여 신청", "상한액": "월 최대 250만원 (1~3개월차)" } },
+            { amount: "최대 13만원", sub: "임신 준비 필수 검진비", title: "임신 사전관리 지원", desc: "건강한 임신 준비를 위한 필수 검진비를 지원합니다.", link: "https://www.e-health.go.kr", info: { "담당기관": "e보건소 공공보건포털", "신청경로": "'임신 사전건강관리 지원' 메뉴", "지원금액": "여성 최대 13만원, 남성 최대 5만원" } },
+            { amount: "정부 지원 확대", sub: "중위소득 250% 이하 가구", title: "아이돌봄 서비스", desc: "맞벌이 가구 등의 돌봄 공백을 채워드립니다.", link: "https://www.idolbom.go.kr", info: { "담당기관": "여성가족부 (아이돌봄서비스)", "신청방법": "복지로 선행 신청 후 홈페이지 신청", "비고": "중위소득 250% 이하 가구 지원" } }
+        ],
+        "여성 취업 및 경력 복귀 지원": [
+            { amount: "최대 240만원 + @", sub: "인턴 및 근속장려금 지원", title: "새일여성인턴 지원금", desc: "경력 단절 여성의 재취업과 고용 안정을 돕습니다.", link: "https://saeil.mogef.go.kr", info: { "담당기관": "여성새로일하기센터", "방법": "센터 찾기 후 구직 등록 및 인턴 신청", "장려금": "기업 80만원 / 본인 60만원 지급" } },
+            { amount: "연 최대 2,300만원", sub: "연구기관 채용 시 인건비 지원", title: "여성 과학기술인 경력 복귀", desc: "경력 단절 여성 과학기술인의 현장 복귀를 지원합니다.", link: "https://www.wbridge.or.kr", info: { "담당기관": "WISET (W브릿지)", "방법": "플랫폼 내 사업 공고 확인 후 신청", "지원금": "박사 2,300만 / 석사 2,100만 수준" } },
+            { amount: "월 최대 250만원", sub: "단축 근무 시 줄어든 급여 지원", title: "육아기 근로시간 단축 급여", desc: "양육을 위한 단축 근무 시 소득을 보전해 드립니다.", link: "https://www.work24.go.kr", info: { "담당기관": "고용노동부 (고용24)", "신청경로": "모성보호 > 육아기 근로시간 단축 급여", "상한액": "월 250만원 (통상임금 100% 기반)" } },
+            { amount: "월 최대 60만원", sub: "동료 업무 분담 시 사업주 지원", title: "업무분담 지원금", desc: "단축 근로자의 업무를 분담한 동료에게 보상합니다.", link: "https://www.work24.go.kr", info: { "담당기관": "고용노동부 (고용24)", "방법": "기업회원 > 모성보호 장려금 신청", "지원금": "사업주에게 월 최대 60만원 지급" } }
+        ],
+        "여성 창업 및 기업 지원": [
+            { amount: "최대 1억원", sub: "사업화 자금 지원", title: "여성기업 창업 지원금", desc: "여성 창업가의 꿈을 실현하기 위한 자금을 지원합니다.", link: "https://www.wbiz.or.kr", info: { "담당기관": "여성기업 종합지원포털", "방법": "홈페이지 내 공고 확인 및 신청", "대상": "예비 창업자 및 3년 미만 초기 창업" } },
+            { amount: "사무 공간 지원", sub: "저렴한 임대료 및 마케팅 지원", title: "여성 전용 창업 공간 지원", desc: "사무실부터 컨설팅까지 원스톱으로 지원합니다.", link: "https://www.wbiz.or.kr", info: { "담당기관": "여성기업 종합지원센터", "방법": "지역별 센터 입주기업 모집 공고 확인", "혜택": "사무 공간 제공 및 마케팅 지원" } },
+            { amount: "저금리 대출 혜택", sub: "여성기업 전용 정책자금", title: "여성 창업 자금 대출", desc: "여성기업 전용 저금리 대출 혜택을 제공합니다.", link: "https://www.kosmes.or.kr", info: { "담당기관": "중소벤처기업진흥공단", "방법": "온라인 신청 예약 후 상담 진행", "금리": "연 2.0% ~ 2.5% 수준 우대" } },
+            { amount: "입찰 가점 부여", sub: "여성기업 확인서 보유 시 가점", title: "공공기관 우선구매 제도", desc: "여성기업 제품의 판로 확대를 적극 지원합니다.", link: "https://www.smpp.go.kr", info: { "담당기관": "공공구매종합정보망", "방법": "SMPP 사이트 내 여성기업 확인서 신청", "혜택": "공공기관 우선구매 및 입찰 가점" } }
+        ],
+        "복지 및 안전 지원": [
+            { amount: "월 10만원 + @", sub: "중위소득 65% 이하 확대", title: "한부모가족 복지급여", desc: "한부모가정 아동양육비를 강화했습니다.", link: "https://www.bokjiro.go.kr", info: { "담당기관": "보건복지부 (복지로)", "신청경로": "복지서비스 신청 > 한부모가족지원", "인상분": "아동양육비 월 10만원으로 인상" } },
+            { amount: "연 16만 8천원", sub: "취약계층 여학생 대상", title: "여성청소년 생리용품 바우처", desc: "여성청소년의 건강권을 위해 바우처를 지급합니다.", link: "https://www.bokjiro.go.kr", info: { "담당기관": "보건복지부 (복지로)", "신청경로": "복지급여 신청 > 여성청소년 생리용품", "지원액": "연간 16만 8,000원 바우처" } },
+            { amount: "월 50만원", sub: "퇴소 시 자립지원수당 신설", title: "성착취 피해청소년 자립지원", desc: "피해 청소년의 안정적인 사회 복귀를 돕습니다.", link: "https://www.mogef.go.kr", info: { "담당기관": "여성가족부 (1388)", "방법": "상담복지센터(1388) 문의 후 연계", "수당": "월 50만원 자립지원수당 지급" } },
+            { amount: "신변 보호 서비스", sub: "안전 장비 대여 및 상담", title: "여성 안전 서비스", desc: "범죄로부터 안전한 환경을 조성합니다.", link: "https://www.safe182.go.kr", info: { "담당기관": "경찰청 (안전Dream)", "방법": "민원실 방문 또는 홈페이지 신고/상담", "서비스": "신변 보호 장비 대여 및 전문 상담" } }
+        ]
+    };
+
+    const container = document.getElementById('content-area');
+
+    for (const [sectionName, items] of Object.entries(fullData)) {
+        const h2 = document.createElement('h2');
+        h2.className = 'section-title';
+        h2.textContent = sectionName;
+        container.appendChild(h2);
+
+        const grid = document.createElement('div');
+        grid.className = 'card-grid';
+
+        items.forEach(p => {
+            let infoRows = '';
+            for (const [label, val] of Object.entries(p.info)) {
+                infoRows += `
+                    <div class="info-row">
+                        <span class="label">${label}</span>
+                        <span class="value" title="${val}">${val}</span>
+                    </div>`;
+            }
+
+            const cardHTML = `
+                <div class="card">
+                    <div class="card-top">
+                        <span class="amount">${p.amount}</span>
+                        <span class="sub-text">${p.sub}</span>
+                    </div>
+                    <div class="card-body">
+                        <h2>${p.title}</h2>
+                        <p class="desc">${p.desc}</p>
+                        <div class="info-box">${infoRows}</div>
+                    </div>
+                    <a href="${p.link}" class="btn-apply" target="_blank">지금 바로 신청하기 &rarr;</a>
+                </div>
+            `;
+            grid.innerHTML += cardHTML;
+        });
+        container.appendChild(grid);
+    }
+</script>
+
+</body>
+</html>
